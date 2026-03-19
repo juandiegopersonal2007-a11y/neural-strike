@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Arena</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="/src/index.css">
+</head>
+
+<body>
+    <div id="game-container"></div>
+
+    <div id="ui-layer">
+        <div id="start-screen">
+            <div class="logo-container">
+                <svg class="futuristic-logo logo-glow" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="100" cy="100" r="95" fill="none" stroke="#00ffcc" stroke-width="2" opacity="0.7"/>
+                    <circle cx="100" cy="100" r="85" fill="none" stroke="#ff00ff" stroke-width="1" opacity="0.4"/>
+                    
+                    <g stroke="#00ffcc" stroke-width="2" stroke-linecap="round">
+                        <line x1="30" y1="100" x2="70" y2="100" opacity="0.8"/>
+                        <line x1="130" y1="100" x2="170" y2="100" opacity="0.8"/>
+                        <line x1="100" y1="30" x2="100" y2="70" opacity="0.8"/>
+                        <line x1="100" y1="130" x2="100" y2="170" opacity="0.8"/>
+                    </g>
+                    
+                    <circle cx="100" cy="100" r="8" fill="#ff00ff" opacity="0.9"/>
+                    <circle cx="100" cy="100" r="5" fill="#00ffff" opacity="0.7"/>
+                    
+                    <g stroke="#0088ff" stroke-width="1.5" opacity="0.6">
+                        <line x1="50" y1="50" x2="70" y2="70"/>
+                        <line x1="150" y1="50" x2="130" y2="70"/>
+                        <line x1="50" y1="150" x2="70" y2="130"/>
+                        <line x1="150" y1="150" x2="130" y2="130"/>
+                    </g>
+                    
+                    <g fill="none" stroke="#00ffcc" stroke-width="1.5" opacity="0.7">
+                        <rect x="45" y="45" width="10" height="10"/>
+                        <rect x="145" y="45" width="10" height="10"/>
+                        <rect x="45" y="145" width="10" height="10"/>
+                        <rect x="145" y="145" width="10" height="10"/>
+                    </g>
+                    
+                    <g stroke="#ff00ff" stroke-width="1" opacity="0.5" stroke-dasharray="5,5">
+                        <circle cx="100" cy="100" r="50" fill="none" style="animation: dashpulse 3s linear infinite;"/>
+                    </g>
+                    
+                    <defs>
+                        <style>
+                            @keyframes dashpulse {
+                                0% { stroke-dashoffset: 0; opacity: 0.5; }
+                                50% { opacity: 0.9; }
+                                100% { stroke-dashoffset: -314; opacity: 0.5; }
+                            }
+                        </style>
+                    </defs>
+                </svg>
+                <h1 class="game-logo-text">NEON ARENA</h1>
+                <p class="tagline">Acción rápida • Multijugador</p>
+            </div>
+
+            <div class="menu-container">
+                <button id="play-btn" class="main-btn">JUGAR</button>
+            </div>
+
+            <div class="footer">
+                © 2026 NEURAL SYSTEMS | CLASSIFIED
+            </div>
+        </div>
+
+        <div id="game-hud" class="hidden">
+            <img id="crosshair" src="/crosshair.svg" alt="crosshair" />
+            <div id="damage-vignette"></div>
+            <div id="hitmarker"></div>
+            <div id="mobile-controls" class="hidden">
+                <div id="touch-joystick">
+                    <div id="joystick-base">
+                        <div id="joystick-knob"></div>
+                    </div>
+                </div>
+                <div id="touch-actions">
+                    <button id="btn-fire" type="button">FIRE</button>
+                    <button id="btn-jump" type="button">JUMP</button>
+                </div>
+            </div>
+
+            <div id="hud-bottom-left">
+                <div class="hud-box">
+                    <span class="hud-label">HEALTH</span>
+                    <span id="hud-health-val" class="hud-value">100</span>
+                    <div class="hud-bar">
+                        <div id="hud-health-bar-fill" class="hud-bar-fill"></div>
+                    </div>
+                </div>
+                <div class="hud-box">
+                    <span class="hud-label">AMMO</span>
+                    <span id="hud-ammo-val" class="hud-value">30/30</span>
+                </div>
+            </div>
+
+            <div id="hud-top-right">
+                <div id="hud-username" class="hud-text">Player</div>
+                <div class="hud-box coin-box">
+                    <span id="hud-coins-val">0</span>
+                </div>
+            </div>
+        </div>
+
+        <div id="loading-screen" class="hidden">
+            <div class="loader"></div>
+            <h1>CARGANDO...</h1>
+        </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

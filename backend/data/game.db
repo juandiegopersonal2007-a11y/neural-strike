@@ -1,0 +1,56 @@
+{
+  "users": [
+    {
+      "_id": "1769057678029",
+      "createdAt": "2026-01-22T04:54:38.029Z",
+      "email": "juandiego@gmail.com",
+      "username": "diego",
+      "password": "56f1b3c64f700ec2dcb9325132ac2007bf6babcfc5ea98eb2f7ad7f9352ccac2fe3a8a4ac8d36467e5693253e13bb09f93291933b6e52352e3c27c156ff50475",
+      "salt": "b379f457083094c0ec6fa57ecb6bb30f",
+      "coins": 1000,
+      "inventory": [
+        "weapon_pistol"
+      ],
+      "stats": {
+        "kills": 0,
+        "deaths": 0,
+        "matchesPlayed": 0
+      }
+    },
+    {
+      "_id": "1769057913453",
+      "createdAt": "2026-01-22T04:58:33.453Z",
+      "email": "juan@ucol.mx",
+      "username": "diego",
+      "password": "3eaedb9ac17c44884dd3bcffbae3b6386e33c0fdba13d90dab3ad2133c7e56c2a59dadf7c31201a841ed08568305f28cc4a3acf2ebb9dd291b5f841233ab3f3a",
+      "salt": "12a4915e99a0f5b363e1b6a8b5251881",
+      "coins": 1000,
+      "inventory": [
+        "weapon_pistol"
+      ],
+      "stats": {
+        "kills": 0,
+        "deaths": 0,
+        "matchesPlayed": 0
+      }
+    },
+    {
+      "_id": "1769553220804",
+      "createdAt": "2026-01-27T22:33:40.804Z",
+      "email": "cesar123@gmail.com",
+      "username": "cesarin",
+      "password": "12b4911f8ac6fb054dfad43b4868efac071f7fae1ed32435a301a012fe967fa5d2ce627231f562a07dfd8c6ae8cfb9254415c98c9c5de00e4b2060291451c089",
+      "salt": "a114bb9c998bfdd6ffe45e900d810432",
+      "coins": 1000,
+      "inventory": [
+        "weapon_pistol"
+      ],
+      "stats": {
+        "kills": 0,
+        "deaths": 0,
+        "matchesPlayed": 0
+      }
+    }
+  ],
+  "matches": []
+}

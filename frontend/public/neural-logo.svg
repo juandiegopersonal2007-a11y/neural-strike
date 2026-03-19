@@ -1,0 +1,52 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <style>
+            @keyframes scanlines {
+                0% { y: 0; }
+                100% { y: 200; }
+            }
+            @keyframes glitch {
+                0%, 100% { transform: translate(0); }
+                20% { transform: translate(-2px, 2px); }
+                40% { transform: translate(-2px, -2px); }
+                60% { transform: translate(2px, 2px); }
+                80% { transform: translate(2px, -2px); }
+            }
+        </style>
+    </defs>
+    
+    <g id="network">
+        <circle cx="100" cy="100" r="6" fill="#ff00ff" opacity="0.9"/>
+        
+        <circle cx="100" cy="50" r="4" fill="#00ffcc" opacity="0.8"/>
+        <circle cx="100" cy="150" r="4" fill="#00ffcc" opacity="0.8"/>
+        <circle cx="50" cy="100" r="4" fill="#00ffcc" opacity="0.8"/>
+        <circle cx="150" cy="100" r="4" fill="#00ffcc" opacity="0.8"/>
+        
+        <circle cx="65" cy="65" r="3" fill="#0088ff" opacity="0.7"/>
+        <circle cx="135" cy="65" r="3" fill="#0088ff" opacity="0.7"/>
+        <circle cx="65" cy="135" r="3" fill="#0088ff" opacity="0.7"/>
+        <circle cx="135" cy="135" r="3" fill="#0088ff" opacity="0.7"/>
+    </g>
+    
+    <g stroke="#00ffcc" stroke-width="1" opacity="0.6" fill="none">
+        <line x1="100" y1="100" x2="100" y2="50"/>
+        <line x1="100" y1="100" x2="100" y2="150"/>
+        <line x1="100" y1="100" x2="50" y2="100"/>
+        <line x1="100" y1="100" x2="150" y2="100"/>
+        
+        <line x1="100" y1="100" x2="65" y2="65"/>
+        <line x1="100" y1="100" x2="135" y2="65"/>
+        <line x1="100" y1="100" x2="65" y2="135"/>
+        <line x1="100" y1="100" x2="135" y2="135"/>
+    </g>
+    
+    <g stroke="#ff00ff" stroke-width="1" opacity="0.4" fill="none">
+        <rect x="20" y="20" width="160" height="160" rx="10"/>
+        <rect x="40" y="40" width="120" height="120" rx="5"/>
+    </g>
+    
+    <g stroke="#00ffcc" stroke-width="1" opacity="0.1">
+        <line x1="0" y1="0" x2="200" y2="0" style="animation: scanlines 3s linear infinite;"/>
+    </g>
+</svg>
